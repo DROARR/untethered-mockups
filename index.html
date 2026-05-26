@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Untethered — Location Page Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --lake-deep: #1B3A57;
+    --lake-mid: #2D5577;
+    --coral: #E8745B;
+    --cream: #FAF6F0;
+    --cream-warm: #F2EBDD;
+    --charcoal: #2A2A2A;
+    --gray: #6B6B6B;
+    --hairline: #E5DFD2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 40px 24px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--coral);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: clamp(36px, 5vw, 52px);
+    color: var(--lake-deep);
+    line-height: 1.1;
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+  }
+  h1 em { font-style: italic; color: var(--coral); font-weight: 400; }
+  .lede {
+    font-size: 18px;
+    color: var(--gray);
+    margin-bottom: 40px;
+    max-width: 580px;
+  }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 40px; }
+  @media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
+  .card {
+    background: white;
+    border: 1px solid var(--hairline);
+    border-radius: 14px;
+    padding: 28px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px rgba(27,58,87,0.08);
+    border-color: var(--coral);
+  }
+  .card-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--lake-deep);
+    margin-bottom: 12px;
+  }
+  .card h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--lake-deep);
+    margin-bottom: 6px;
+    line-height: 1.2;
+  }
+  .card p { font-size: 14px; color: var(--gray); margin-bottom: 14px; }
+  .card .open {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--coral);
+  }
+  .notes {
+    background: var(--cream-warm);
+    border-left: 3px solid var(--coral);
+    padding: 20px 24px;
+    border-radius: 6px;
+    font-size: 14.5px;
+  }
+  .notes strong { color: var(--lake-deep); font-weight: 600; }
+  .notes ul { margin: 10px 0 0 18px; }
+  .notes li { padding: 3px 0; }
+  footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--gray);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Untethered · Location-page mockups</span>
+    <h1>Two location pages, <em>same workspace,</em> different neighborhoods.</h1>
+    <p class="lede">
+      Proposed redesigns for our Cowork Tahoe (California-side midtown) and Untethered Zephyr Cove (Nevada-side Stateline) location pages. Both sites point to the same booking system — the user picks by whichever neighborhood they're staying in. Open each and let me know what reads well and what doesn't.
+    </p>
+
+    <div class="cards">
+      <a href="coworktahoe-redesign.html" class="card">
+        <div class="card-tag">Midtown · California side</div>
+        <h2>Cowork Tahoe</h2>
+        <p>Harrison Avenue, three blocks from Regan Beach. Our original location, opened 2016.</p>
+        <span class="open">Open mockup →</span>
+      </a>
+      <a href="untethered-zephyr-cove.html" class="card">
+        <div class="card-tag">Stateline · Nevada side</div>
+        <h2>Untethered Zephyr Cove</h2>
+        <p>Round Hill Shopping Center on US-50. Lakeside, near the casinos and Heavenly Village.</p>
+        <span class="open">Open mockup →</span>
+      </a>
+    </div>
+
+    <div class="notes">
+      <strong>Looking for feedback on:</strong>
+      <ul>
+        <li>Does the brand hierarchy (Untethered parent, Cowork Tahoe / Zephyr Cove as locations) read clearly?</li>
+        <li>Is the "same workspace, different neighborhoods" framing convincing for visitors picking between them?</li>
+        <li>Do the four products (day pass / memberships / conference rooms / virtual office) tell a complete story?</li>
+        <li>Membership comparison table — does the upsell from Flex to Dedicated feel obvious without being pushy?</li>
+        <li>Anything missing that would stop you from booking?</li>
+      </ul>
+    </div>
+
+    <footer>
+      Mockups by Untethered · For feedback, not yet live · Last updated 2026-05-22
+    </footer>
+  </div>
+</body>
+</html>
